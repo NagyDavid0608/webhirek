@@ -1,0 +1,54 @@
+body{
+    font-family: Arial;
+    background-color: lightgray;
+}
+
+
+header{
+   background-color: blanchedalmond;
+    color: white;
+    text-align: center;
+   width: 750px;
+   margin: 0 auto ;
+   border-radius: 15px;
+
+ 
+}
+h2{
+color: darkblue;
+}
+
+li{
+  
+    list-style-type: none;
+    display: inline;
+}
+
+
+p{
+    color: #000;
+}
+
+article{
+   background-color: white;
+    text-align: center;
+    width: 750px;
+    border: 5;
+    border-radius: 15px;
+    margin: 0 auto;
+    margin: auto;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    
+}
+
+footer{
+    text-align: center  
+}
+footer{
+    
+    font-size: 14px;
+}
